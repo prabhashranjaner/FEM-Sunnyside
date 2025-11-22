@@ -1,0 +1,9 @@
+export { default as Header } from "./Header/Header";
+export { default as HeroSection } from "./HeroSection/HeroSection";
+export { default as TransformSection } from "./TransformSection/TransformSection";
+export { default as StandoutSection } from "./StandoutSection/StandoutSection";
+export { default as GraphicSection } from "./GraphicSection/GraphicSection";
+export { default as PhotographySection } from "./PhotographySection/PhotographySection";
+export { default as TestimonialSection } from "./TestimonialSection/TestimonialSection";
+export { default as GallerySection } from "./GallerySection/GallerySection";
+export { default as Footer } from "./Footer/Footer";
